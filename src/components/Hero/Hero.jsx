@@ -14,10 +14,10 @@ export const Hero = () => (
     <section id="top" className={styles.hero} aria-labelledby="hero-title">
       <div className={`container ${styles.grid}`}>
         <div className={styles.copy}>
-          <p className={styles.place}>
+          {/* <p className={styles.place}>
             <MapPinIcon width={18} height={18} />
             {profile.location}
-          </p>
+          </p> */}
 
           <h1 id="hero-title" className={styles.title}>
             <span className={styles.name}>{profile.name}</span>{" "}
