@@ -6,8 +6,10 @@ import { Experience } from "./components/Experience/Experience";
 import { Projects } from "./components/Projects/Projects";
 import { Contact } from "./components/Contact/Contact";
 import { Footer } from "./components/Contact/Footer";
+import { useVisitNotify } from "./hooks/useVisitNotify";
 
 function App() {
+   useVisitNotify();
   return (
     <>
       <a className="skip-link" href="#main">

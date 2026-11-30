@@ -6,7 +6,7 @@ export const Footer = () => (
   <footer className={styles.footer}>
     <div className={`container ${styles.inner}`}>
       <p>
-        &copy; {new Date().getFullYear()} {profile.name}. Built with React and Vite.
+        &copy; {new Date().getFullYear()} {profile.name}. Built with Love.
       </p>
       <a className={styles.top} href="#top">
         <ArrowUpIcon width={16} height={16} />
