@@ -4,6 +4,7 @@ import { PaymentFlow } from "./PaymentFlow";
 import { Star } from "../ui/Decor";
 import { DownloadIcon, GithubIcon, LinkedinIcon, MailIcon, MapPinIcon } from "../ui/Icons";
 import styles from "./Hero.module.css";
+import { ConnectStar } from "./ConnectStar";
 
 // The ticker reuses the skills you already flagged as core, so it stays in sync with skills.json.
 const TICKER = skills.flatMap((g) => g.items.filter((i) => i.core).map((i) => i.name));
@@ -73,7 +74,8 @@ export const Hero = () => (
               height="640"
             />
           </div>
-          <Star className={styles.star} points={12} inner={36} />
+          <ConnectStar />
+          {/* <Star className={styles.star} points={12} inner={36} /> */}
           <div className={`halftone ${styles.dots}`} aria-hidden="true" />
           <div className={styles.sticker}>
             <strong>{profile.stats[0].value}</strong>
